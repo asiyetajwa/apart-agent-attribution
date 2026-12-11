@@ -87,7 +87,7 @@ Share of test streams called machine after 10 / 40 instructions:
 
 Probe alone with holds up to 10 min, after 40 instructions: replay 0.481, cron 0.373, parallel mimic 0.108.
 
-People are flagged at 0.019 after 40 instructions under holds, above the 1% target: the threshold is calibrated per prefix and the two tests add their false alarms. We report it as measured.
+People are flagged at 0.019 after 40 instructions under holds, above the 1% target. The probe flags no person; these are 3 of the 158 test people whose streams reach 40 instructions (fewer streams are that long: 500 at 10, 266 at 20, 158 at 40), so the rate is noisy. We report it as measured.
 
 Reading: without holds the passive model alone catches clocks and bots and misses most mimics. Holds add the probe, which lifts replay, the hardest passive case.
 
