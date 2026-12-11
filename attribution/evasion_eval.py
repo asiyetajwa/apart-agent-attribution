@@ -40,15 +40,21 @@ def evaluate(sim, feats, seen, folds=5):
             {t: {str(p): float(np.mean(v)) for p, v in d.items() if v} for t, d in early.items()})
 
 
+COUPLING = ['lat_task', 'first_in_task', 'overlap', 'lat_actor', 'coupled_now', 'coupled_frac']
+FEATURE_SETS = [('latency_only', LATENCY_ONLY), ('coupling_only', COUPLING),
+                ('timing_without_coupling', [f for f in NAMES if f not in COUPLING]), ('full_timing', NAMES)]
+
 if __name__ == '__main__':
     df = pd.read_parquet(sys.argv[1])
-    sim = build(df)
-    sim.to_parquet(sys.argv[2].replace('.json', '.parquet'))
+    seeds = [int(x) for x in (sys.argv[3] if len(sys.argv) > 3 else '0').split(',')]
     res = {}
-    coupling = ['lat_task', 'first_in_task', 'overlap', 'lat_actor', 'coupled_now', 'coupled_frac']
-    for fs_name, feats in [('latency_only', LATENCY_ONLY), ('coupling_only', coupling), ('full_timing', NAMES)]:
-        for seen_name, seen in SEEN.items():
-            auc, early = evaluate(sim, feats, seen)
-            res[f'{fs_name}/trained_on_{seen_name}'] = {'auroc': auc, 'auroc_by_event_position': early}
-            print(fs_name, seen_name, {t: f"{v['mean']:.3f}±{v['std']:.3f}" for t, v in auc.items()}, flush=True)
+    for seed in seeds:
+        sim = build(df, seed=seed)
+        if seed == seeds[0]:
+            sim.to_parquet(sys.argv[2].replace('.json', '.parquet'))
+        for fs_name, feats in FEATURE_SETS:
+            for seen_name, seen in SEEN.items():
+                auc, early = evaluate(sim, feats, seen)
+                res[f'seed{seed}/{fs_name}/trained_on_{seen_name}'] = {'auroc': auc, 'auroc_by_event_position': early}
+                print(seed, fs_name, seen_name, {t: f"{v['mean']:.3f}" for t, v in auc.items()}, flush=True)
     json.dump(res, open(sys.argv[2], 'w'), indent=1)
