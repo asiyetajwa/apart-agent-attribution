@@ -15,7 +15,7 @@ PERIODS = {'p60s': 60.0, 'p1h': 3600.0, 'p1d': 86400.0, 'p1w': 604800.0}
 NAMES = [
     'lat_task', 'first_in_task', 'overlap',  # latency after the agent's previous output in this thread
     'lat_actor', 'coupled_now',  # latency after any of this actor's agent runs finished
-    'gap_actor', 'n_hist',
+    'gap_actor', 'n_hist', 'review_corr',
     'gap_mean', 'gap_std', 'burstiness', 'frac_fast',
     'hour_entropy', 'sleep_gap_h', 'weekend_frac', 'coupled_frac',
     *[f'tick_{k}' for k in PERIODS],
@@ -45,6 +45,7 @@ def actor_features(created, completed, thread):
     n = len(created)
     out = np.full((n, len(NAMES)), np.nan)
     last_done_in_thread = {}
+    review = []  # (length of the run just finished, pause before the next instruction)
     done_sorted = []  # completion times seen so far (all earlier runs of this actor)
     for i in range(n):
         t = created[i]
@@ -87,6 +88,16 @@ def actor_features(created, completed, thread):
             for k, p in PERIODS.items():
                 f[f'tick_{k}'] = _rayleigh(past, p)
         # Share of this actor's earlier instructions that came within 10 minutes of a run finishing.
+        # Review time: people pause longer after longer runs (AgentLogs: +0.44 to +0.68 s per second
+        # of run, results/README). A controller that draws its delays blind to the run does not.
+        if prev is not None and i > 0 and not math.isnan(completed[i - 1]) and t >= completed[i - 1]:
+            review.append((completed[i - 1] - created[i - 1], t - completed[i - 1]))
+        recent = review[-HIST:]
+        if len(recent) >= 4:
+            a = np.argsort(np.argsort([r[0] for r in recent]))
+            b = np.argsort(np.argsort([r[1] for r in recent]))
+            c = np.corrcoef(a, b)[0, 1]
+            f['review_corr'] = float(c) if np.isfinite(c) else 0.0
         f['coupled_frac'] = np.nan
         out[i] = [f.get(k, np.nan) for k in NAMES]
         if i >= 1:
