@@ -1,0 +1,226 @@
+{
+ "latency_only/naive/cron": [
+  0.6387392830965347,
+  0.0031395206192570547
+ ],
+ "latency_only/naive/cron_jitter": [
+  0.5687424077823032,
+  0.0014088200544869146
+ ],
+ "latency_only/naive/event_bot": [
+  0.6905374147133155,
+  0.003045316792847153
+ ],
+ "latency_only/naive/delay_mimic": [
+  0.47104997618185873,
+  0.0010852578981013453
+ ],
+ "latency_only/naive/full_mimic": [
+  0.46706291104072095,
+  0.0010803242305244397
+ ],
+ "latency_only/naive/parallel_mimic": [
+  0.49181697288556886,
+  0.0014925158828775667
+ ],
+ "latency_only/naive/replay": [
+  0.5204336685586507,
+  0.0009860148136014084
+ ],
+ "latency_only/all/cron": [
+  0.6037217489837042,
+  0.002502747890135303
+ ],
+ "latency_only/all/cron_jitter": [
+  0.546701324506144,
+  0.0022573814398123724
+ ],
+ "latency_only/all/event_bot": [
+  0.6536072137121072,
+  0.0018814535387210044
+ ],
+ "latency_only/all/delay_mimic": [
+  0.5933943301299028,
+  0.0017362374145909896
+ ],
+ "latency_only/all/full_mimic": [
+  0.6085092042787185,
+  0.002167862252939286
+ ],
+ "latency_only/all/parallel_mimic": [
+  0.6182196831366369,
+  0.0021201147696007627
+ ],
+ "latency_only/all/replay": [
+  0.6371613333418515,
+  0.0008643268593627904
+ ],
+ "coupling_only/naive/cron": [
+  0.941383563975888,
+  0.0006268110385041169
+ ],
+ "coupling_only/naive/cron_jitter": [
+  0.907496337241157,
+  0.0018497498517458205
+ ],
+ "coupling_only/naive/event_bot": [
+  0.9929720645105767,
+  8.67470044742395e-05
+ ],
+ "coupling_only/naive/delay_mimic": [
+  0.4501495184916395,
+  0.0031576815397910698
+ ],
+ "coupling_only/naive/full_mimic": [
+  0.4954477542697487,
+  0.005607318214224463
+ ],
+ "coupling_only/naive/parallel_mimic": [
+  0.501203489248871,
+  0.005489231568307982
+ ],
+ "coupling_only/naive/replay": [
+  0.5313461706163023,
+  0.004038009064249009
+ ],
+ "coupling_only/all/cron": [
+  0.9020015872846857,
+  0.0017344098335244126
+ ],
+ "coupling_only/all/cron_jitter": [
+  0.8558292844070161,
+  0.003607217019599439
+ ],
+ "coupling_only/all/event_bot": [
+  0.9861228862884474,
+  0.0003719067174072605
+ ],
+ "coupling_only/all/delay_mimic": [
+  0.6283779201262067,
+  0.0012588575112930183
+ ],
+ "coupling_only/all/full_mimic": [
+  0.6551226065723189,
+  0.0009338715726980682
+ ],
+ "coupling_only/all/parallel_mimic": [
+  0.6576909806156747,
+  0.0018957160440207803
+ ],
+ "coupling_only/all/replay": [
+  0.6889274287643351,
+  0.001035538218425376
+ ],
+ "timing_without_coupling/naive/cron": [
+  0.9975400079676272,
+  1.4795860748181501e-05
+ ],
+ "timing_without_coupling/naive/cron_jitter": [
+  0.9953470800938858,
+  9.029475593934065e-05
+ ],
+ "timing_without_coupling/naive/event_bot": [
+  0.9897813125565634,
+  0.00030905911962161636
+ ],
+ "timing_without_coupling/naive/delay_mimic": [
+  0.35959938416236586,
+  0.012441082497462085
+ ],
+ "timing_without_coupling/naive/full_mimic": [
+  0.4733474024369007,
+  0.01987480346172967
+ ],
+ "timing_without_coupling/naive/parallel_mimic": [
+  0.48648133255638465,
+  0.013917451397578348
+ ],
+ "timing_without_coupling/naive/replay": [
+  0.46388899057571037,
+  0.00767558173578666
+ ],
+ "timing_without_coupling/all/cron": [
+  0.9902153283436138,
+  0.0001542390031721977
+ ],
+ "timing_without_coupling/all/cron_jitter": [
+  0.9863766818879839,
+  0.00033790733799124987
+ ],
+ "timing_without_coupling/all/event_bot": [
+  0.9606529695888097,
+  0.0011430147263272314
+ ],
+ "timing_without_coupling/all/delay_mimic": [
+  0.8376977080306877,
+  0.003712012460572712
+ ],
+ "timing_without_coupling/all/full_mimic": [
+  0.861294951405393,
+  0.0013455393917197896
+ ],
+ "timing_without_coupling/all/parallel_mimic": [
+  0.7971183174477745,
+  0.002937504320008312
+ ],
+ "timing_without_coupling/all/replay": [
+  0.6711098206119365,
+  0.002867824349509417
+ ],
+ "full_timing/naive/cron": [
+  0.9990185989661183,
+  1.634023845895296e-05
+ ],
+ "full_timing/naive/cron_jitter": [
+  0.9976599737262918,
+  2.0779485467987945e-05
+ ],
+ "full_timing/naive/event_bot": [
+  0.9988892046481027,
+  4.057946363257011e-05
+ ],
+ "full_timing/naive/delay_mimic": [
+  0.47700856244627277,
+  0.020732901509395583
+ ],
+ "full_timing/naive/full_mimic": [
+  0.5534876464804026,
+  0.015767775532361823
+ ],
+ "full_timing/naive/parallel_mimic": [
+  0.5296069510376546,
+  0.015361223147699292
+ ],
+ "full_timing/naive/replay": [
+  0.5158359031767836,
+  0.010203986236935686
+ ],
+ "full_timing/all/cron": [
+  0.9917418902046548,
+  5.688893585794257e-05
+ ],
+ "full_timing/all/cron_jitter": [
+  0.9873244195361699,
+  0.0001643705037126202
+ ],
+ "full_timing/all/event_bot": [
+  0.9929143950390902,
+  0.00014551468018520286
+ ],
+ "full_timing/all/delay_mimic": [
+  0.8797109424928812,
+  0.003443437671842106
+ ],
+ "full_timing/all/full_mimic": [
+  0.8928652933336156,
+  0.0010031815409191674
+ ],
+ "full_timing/all/parallel_mimic": [
+  0.8440433439309594,
+  0.0018608931207592056
+ ],
+ "full_timing/all/replay": [
+  0.7511850525337384,
+  0.002600345744603203
+ ]
+}
