@@ -1,0 +1,608 @@
+{
+ "hold_0s": {
+  "5": {
+   "cron": {
+    "passive": 1.0,
+    "probe": 0.0,
+    "either": 1.0,
+    "n": 500
+   },
+   "cron_jitter": {
+    "passive": 0.882,
+    "probe": 0.0,
+    "either": 0.882,
+    "n": 500
+   },
+   "delay_mimic": {
+    "passive": 0.048,
+    "probe": 0.0,
+    "either": 0.048,
+    "n": 500
+   },
+   "event_bot": {
+    "passive": 0.952,
+    "probe": 0.0,
+    "either": 0.952,
+    "n": 500
+   },
+   "full_mimic": {
+    "passive": 0.158,
+    "probe": 0.0,
+    "either": 0.158,
+    "n": 500
+   },
+   "human": {
+    "passive": 0.022,
+    "probe": 0.0,
+    "either": 0.022,
+    "n": 500
+   },
+   "parallel_mimic": {
+    "passive": 0.142,
+    "probe": 0.0,
+    "either": 0.142,
+    "n": 500
+   },
+   "replay": {
+    "passive": 0.112,
+    "probe": 0.0,
+    "either": 0.112,
+    "n": 500
+   }
+  },
+  "10": {
+   "cron": {
+    "passive": 1.0,
+    "probe": 0.0,
+    "either": 1.0,
+    "n": 500
+   },
+   "cron_jitter": {
+    "passive": 0.96,
+    "probe": 0.0,
+    "either": 0.96,
+    "n": 500
+   },
+   "delay_mimic": {
+    "passive": 0.028,
+    "probe": 0.0,
+    "either": 0.028,
+    "n": 500
+   },
+   "event_bot": {
+    "passive": 0.984,
+    "probe": 0.0,
+    "either": 0.984,
+    "n": 500
+   },
+   "full_mimic": {
+    "passive": 0.148,
+    "probe": 0.0,
+    "either": 0.148,
+    "n": 500
+   },
+   "human": {
+    "passive": 0.004,
+    "probe": 0.0,
+    "either": 0.004,
+    "n": 500
+   },
+   "parallel_mimic": {
+    "passive": 0.12,
+    "probe": 0.0,
+    "either": 0.12,
+    "n": 500
+   },
+   "replay": {
+    "passive": 0.086,
+    "probe": 0.0,
+    "either": 0.086,
+    "n": 500
+   }
+  },
+  "20": {
+   "cron": {
+    "passive": 1.0,
+    "probe": 0.0,
+    "either": 1.0,
+    "n": 266
+   },
+   "cron_jitter": {
+    "passive": 0.9887218045112782,
+    "probe": 0.0,
+    "either": 0.9887218045112782,
+    "n": 266
+   },
+   "delay_mimic": {
+    "passive": 0.08646616541353383,
+    "probe": 0.0,
+    "either": 0.08646616541353383,
+    "n": 266
+   },
+   "event_bot": {
+    "passive": 1.0,
+    "probe": 0.0,
+    "either": 1.0,
+    "n": 266
+   },
+   "full_mimic": {
+    "passive": 0.24436090225563908,
+    "probe": 0.0,
+    "either": 0.24436090225563908,
+    "n": 266
+   },
+   "human": {
+    "passive": 0.0037593984962406013,
+    "probe": 0.0,
+    "either": 0.0037593984962406013,
+    "n": 266
+   },
+   "parallel_mimic": {
+    "passive": 0.23308270676691728,
+    "probe": 0.0,
+    "either": 0.23308270676691728,
+    "n": 266
+   },
+   "replay": {
+    "passive": 0.11654135338345864,
+    "probe": 0.0,
+    "either": 0.11654135338345864,
+    "n": 266
+   }
+  },
+  "40": {
+   "cron": {
+    "passive": 1.0,
+    "probe": 0.0,
+    "either": 1.0,
+    "n": 158
+   },
+   "cron_jitter": {
+    "passive": 0.9936708860759493,
+    "probe": 0.0,
+    "either": 0.9936708860759493,
+    "n": 158
+   },
+   "delay_mimic": {
+    "passive": 0.34177215189873417,
+    "probe": 0.0,
+    "either": 0.34177215189873417,
+    "n": 158
+   },
+   "event_bot": {
+    "passive": 1.0,
+    "probe": 0.0,
+    "either": 1.0,
+    "n": 158
+   },
+   "full_mimic": {
+    "passive": 0.2848101265822785,
+    "probe": 0.0,
+    "either": 0.2848101265822785,
+    "n": 158
+   },
+   "human": {
+    "passive": 0.0,
+    "probe": 0.0,
+    "either": 0.0,
+    "n": 158
+   },
+   "parallel_mimic": {
+    "passive": 0.22151898734177214,
+    "probe": 0.0,
+    "either": 0.22151898734177214,
+    "n": 158
+   },
+   "replay": {
+    "passive": 0.17088607594936708,
+    "probe": 0.0,
+    "either": 0.17088607594936708,
+    "n": 158
+   }
+  }
+ },
+ "hold_600s": {
+  "5": {
+   "cron": {
+    "passive": 1.0,
+    "probe": 0.08,
+    "either": 1.0,
+    "n": 500
+   },
+   "cron_jitter": {
+    "passive": 0.738,
+    "probe": 0.07,
+    "either": 0.766,
+    "n": 500
+   },
+   "delay_mimic": {
+    "passive": 0.036,
+    "probe": 0.0,
+    "either": 0.036,
+    "n": 500
+   },
+   "event_bot": {
+    "passive": 0.932,
+    "probe": 0.0,
+    "either": 0.932,
+    "n": 500
+   },
+   "full_mimic": {
+    "passive": 0.092,
+    "probe": 0.0,
+    "either": 0.092,
+    "n": 500
+   },
+   "human": {
+    "passive": 0.01,
+    "probe": 0.0,
+    "either": 0.01,
+    "n": 500
+   },
+   "parallel_mimic": {
+    "passive": 0.114,
+    "probe": 0.016,
+    "either": 0.126,
+    "n": 500
+   },
+   "replay": {
+    "passive": 0.068,
+    "probe": 0.076,
+    "either": 0.13,
+    "n": 500
+   }
+  },
+  "10": {
+   "cron": {
+    "passive": 1.0,
+    "probe": 0.138,
+    "either": 1.0,
+    "n": 500
+   },
+   "cron_jitter": {
+    "passive": 0.946,
+    "probe": 0.134,
+    "either": 0.96,
+    "n": 500
+   },
+   "delay_mimic": {
+    "passive": 0.058,
+    "probe": 0.0,
+    "either": 0.058,
+    "n": 500
+   },
+   "event_bot": {
+    "passive": 0.988,
+    "probe": 0.0,
+    "either": 0.988,
+    "n": 500
+   },
+   "full_mimic": {
+    "passive": 0.182,
+    "probe": 0.0,
+    "either": 0.182,
+    "n": 500
+   },
+   "human": {
+    "passive": 0.002,
+    "probe": 0.0,
+    "either": 0.002,
+    "n": 500
+   },
+   "parallel_mimic": {
+    "passive": 0.166,
+    "probe": 0.032,
+    "either": 0.192,
+    "n": 500
+   },
+   "replay": {
+    "passive": 0.108,
+    "probe": 0.162,
+    "either": 0.244,
+    "n": 500
+   }
+  },
+  "20": {
+   "cron": {
+    "passive": 1.0,
+    "probe": 0.23684210526315788,
+    "either": 1.0,
+    "n": 266
+   },
+   "cron_jitter": {
+    "passive": 0.9962406015037594,
+    "probe": 0.21052631578947367,
+    "either": 1.0,
+    "n": 266
+   },
+   "delay_mimic": {
+    "passive": 0.16917293233082706,
+    "probe": 0.0,
+    "either": 0.16917293233082706,
+    "n": 266
+   },
+   "event_bot": {
+    "passive": 1.0,
+    "probe": 0.0,
+    "either": 1.0,
+    "n": 266
+   },
+   "full_mimic": {
+    "passive": 0.34962406015037595,
+    "probe": 0.0,
+    "either": 0.34962406015037595,
+    "n": 266
+   },
+   "human": {
+    "passive": 0.0037593984962406013,
+    "probe": 0.0,
+    "either": 0.0037593984962406013,
+    "n": 266
+   },
+   "parallel_mimic": {
+    "passive": 0.2669172932330827,
+    "probe": 0.06390977443609022,
+    "either": 0.3082706766917293,
+    "n": 266
+   },
+   "replay": {
+    "passive": 0.15413533834586465,
+    "probe": 0.2706766917293233,
+    "either": 0.3609022556390977,
+    "n": 266
+   }
+  },
+  "40": {
+   "cron": {
+    "passive": 1.0,
+    "probe": 0.37341772151898733,
+    "either": 1.0,
+    "n": 158
+   },
+   "cron_jitter": {
+    "passive": 1.0,
+    "probe": 0.4050632911392405,
+    "either": 1.0,
+    "n": 158
+   },
+   "delay_mimic": {
+    "passive": 0.759493670886076,
+    "probe": 0.0,
+    "either": 0.759493670886076,
+    "n": 158
+   },
+   "event_bot": {
+    "passive": 1.0,
+    "probe": 0.0,
+    "either": 1.0,
+    "n": 158
+   },
+   "full_mimic": {
+    "passive": 0.7025316455696202,
+    "probe": 0.0,
+    "either": 0.7025316455696202,
+    "n": 158
+   },
+   "human": {
+    "passive": 0.0189873417721519,
+    "probe": 0.0,
+    "either": 0.0189873417721519,
+    "n": 158
+   },
+   "parallel_mimic": {
+    "passive": 0.5632911392405063,
+    "probe": 0.10759493670886076,
+    "either": 0.620253164556962,
+    "n": 158
+   },
+   "replay": {
+    "passive": 0.31645569620253167,
+    "probe": 0.4810126582278481,
+    "either": 0.6392405063291139,
+    "n": 158
+   }
+  }
+ },
+ "hold_3600s": {
+  "5": {
+   "cron": {
+    "passive": 1.0,
+    "probe": 0.266,
+    "either": 1.0,
+    "n": 500
+   },
+   "cron_jitter": {
+    "passive": 0.804,
+    "probe": 0.268,
+    "either": 0.87,
+    "n": 500
+   },
+   "delay_mimic": {
+    "passive": 0.09,
+    "probe": 0.0,
+    "either": 0.09,
+    "n": 500
+   },
+   "event_bot": {
+    "passive": 0.96,
+    "probe": 0.0,
+    "either": 0.96,
+    "n": 500
+   },
+   "full_mimic": {
+    "passive": 0.128,
+    "probe": 0.0,
+    "either": 0.128,
+    "n": 500
+   },
+   "human": {
+    "passive": 0.008,
+    "probe": 0.0,
+    "either": 0.008,
+    "n": 500
+   },
+   "parallel_mimic": {
+    "passive": 0.138,
+    "probe": 0.028,
+    "either": 0.154,
+    "n": 500
+   },
+   "replay": {
+    "passive": 0.138,
+    "probe": 0.204,
+    "either": 0.264,
+    "n": 500
+   }
+  },
+  "10": {
+   "cron": {
+    "passive": 1.0,
+    "probe": 0.382,
+    "either": 1.0,
+    "n": 500
+   },
+   "cron_jitter": {
+    "passive": 0.986,
+    "probe": 0.388,
+    "either": 0.994,
+    "n": 500
+   },
+   "delay_mimic": {
+    "passive": 0.178,
+    "probe": 0.0,
+    "either": 0.178,
+    "n": 500
+   },
+   "event_bot": {
+    "passive": 1.0,
+    "probe": 0.0,
+    "either": 1.0,
+    "n": 500
+   },
+   "full_mimic": {
+    "passive": 0.264,
+    "probe": 0.0,
+    "either": 0.264,
+    "n": 500
+   },
+   "human": {
+    "passive": 0.008,
+    "probe": 0.0,
+    "either": 0.008,
+    "n": 500
+   },
+   "parallel_mimic": {
+    "passive": 0.202,
+    "probe": 0.06,
+    "either": 0.246,
+    "n": 500
+   },
+   "replay": {
+    "passive": 0.2,
+    "probe": 0.392,
+    "either": 0.47,
+    "n": 500
+   }
+  },
+  "20": {
+   "cron": {
+    "passive": 1.0,
+    "probe": 0.5225563909774437,
+    "either": 1.0,
+    "n": 266
+   },
+   "cron_jitter": {
+    "passive": 0.9962406015037594,
+    "probe": 0.5263157894736842,
+    "either": 1.0,
+    "n": 266
+   },
+   "delay_mimic": {
+    "passive": 0.19172932330827067,
+    "probe": 0.0,
+    "either": 0.19172932330827067,
+    "n": 266
+   },
+   "event_bot": {
+    "passive": 0.9962406015037594,
+    "probe": 0.0,
+    "either": 0.9962406015037594,
+    "n": 266
+   },
+   "full_mimic": {
+    "passive": 0.4548872180451128,
+    "probe": 0.0,
+    "either": 0.4548872180451128,
+    "n": 266
+   },
+   "human": {
+    "passive": 0.0037593984962406013,
+    "probe": 0.0,
+    "either": 0.0037593984962406013,
+    "n": 266
+   },
+   "parallel_mimic": {
+    "passive": 0.3308270676691729,
+    "probe": 0.08646616541353383,
+    "either": 0.38721804511278196,
+    "n": 266
+   },
+   "replay": {
+    "passive": 0.19924812030075187,
+    "probe": 0.5864661654135338,
+    "either": 0.631578947368421,
+    "n": 266
+   }
+  },
+  "40": {
+   "cron": {
+    "passive": 1.0,
+    "probe": 0.6772151898734177,
+    "either": 1.0,
+    "n": 158
+   },
+   "cron_jitter": {
+    "passive": 1.0,
+    "probe": 0.6835443037974683,
+    "either": 1.0,
+    "n": 158
+   },
+   "delay_mimic": {
+    "passive": 0.7974683544303798,
+    "probe": 0.0,
+    "either": 0.7974683544303798,
+    "n": 158
+   },
+   "event_bot": {
+    "passive": 1.0,
+    "probe": 0.0,
+    "either": 1.0,
+    "n": 158
+   },
+   "full_mimic": {
+    "passive": 0.8291139240506329,
+    "probe": 0.0,
+    "either": 0.8291139240506329,
+    "n": 158
+   },
+   "human": {
+    "passive": 0.0189873417721519,
+    "probe": 0.0,
+    "either": 0.0189873417721519,
+    "n": 158
+   },
+   "parallel_mimic": {
+    "passive": 0.6772151898734177,
+    "probe": 0.12658227848101267,
+    "either": 0.7341772151898734,
+    "n": 158
+   },
+   "replay": {
+    "passive": 0.3860759493670886,
+    "probe": 0.7848101265822784,
+    "either": 0.8607594936708861,
+    "n": 158
+   }
+  }
+ }
+}
