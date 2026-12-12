@@ -1,0 +1,32 @@
+{
+ "async_human": {
+  "spearman": 0.113,
+  "ci95": [
+   0.089,
+   0.132
+  ],
+  "pairs": 213941,
+  "accounts": 13266,
+  "median_latency_s": 1279.1
+ },
+ "live_human": {
+  "spearman": 0.335,
+  "ci95": [
+   0.313,
+   0.358
+  ],
+  "pairs": 20698,
+  "accounts": 3601,
+  "median_latency_s": 405.1
+ },
+ "machine": {
+  "spearman": 0.196,
+  "ci95": [
+   0.045,
+   0.34
+  ],
+  "pairs": 194,
+  "accounts": 82,
+  "median_latency_s": 1559.8
+ }
+}
