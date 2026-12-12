@@ -20,7 +20,7 @@ CAST = [('human', 'A real person'), ('cron', 'A scheduler'), ('event_bot', 'An i
 
 df = pd.read_parquet(sys.argv[1])
 bundle = joblib.load('models/passive.joblib')
-trained = {s['stream'] for s in human_streams(df, n=1500, seed=7)}
+trained = {s['stream'] for s in human_streams(df, n=3000, seed=7)}
 pool = [s for s in human_streams(df, n=3000, seed=99) if s['stream'] not in trained and len(s['t']) >= 30]
 lat_pool = human_latencies(pool)
 rng = np.random.default_rng(3)
@@ -36,7 +36,7 @@ for cls, name in CAST:
     order = sorted(range(len(rows)), key=lambda i: rows[i]['t'])
     out.append({'id': cls, 'name': name, 'events': [
         {'t': round(rows[i]['t'] - t0), 'run': round(base['dur'][i]), 'hold': round(H[i]), 'thread': rows[i]['thread'][-4:],
-         'p': s['p_machine'], 'thr': s['threshold'], 'hits': s['probe_hits'], 'verdict': s['verdict']}
+         'p': s['p_machine'], 'thr': s['threshold'], 'hits': s['probe_hits'], 'cp': s['checkpoint'], 'verdict': s['verdict']}
         for i, s in zip(order, scored)]})
     print(name, [s['verdict'][:7] for s in scored][::5], 'first machine call at', next((s['n'] for s in scored if s['verdict'].startswith('machine')), None))
 json.dump({'streams': out, 'thresholdFpr': bundle['fpr']}, open('demo/streams.json', 'w'))
